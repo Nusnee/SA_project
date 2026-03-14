@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="css/mamastock.css">
+  <title>Receive Product — MamaStock</title>
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="brand">ระบบสต็อกผลิตภัณฑ์<br>แม่และเด็ก</div>
+      <div class="brand-sub">MamaStock System</div>
+      <div class="user-row">
+        <div>
+          <div class="user-name">ผู้ดูแลระบบ</div>
+          <div class="user-role">admin</div>
+        </div>
+        <div class="u-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white"
+            stroke-width="2.5">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg></div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item ACTIVE_DASHBOARD">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" />
+            <rect x="14" y="3" width="7" height="7" />
+            <rect x="14" y="14" width="7" height="7" />
+            <rect x="3" y="14" width="7" height="7" />
+          </svg>
+        </span>Dashboard
+      </a>
+
+      <a href="products.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+          </svg>
+        </span>Products
+      </a>
+
+      <a href="sales.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+        </span>Sales
+      </a>
+
+      <a href="lowstock.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+            <line x1="12" y1="9" x2="12" y2="13" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+        </span>Almost out of stock
+      </a>
+
+      <a href="orders.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+          </svg>
+        </span>Purchase
+      </a>
+
+      <a href="receive.html" class="nav-item active">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="1" y="3" width="15" height="13" />
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+            <circle cx="5.5" cy="18.5" r="2.5" />
+            <circle cx="18.5" cy="18.5" r="2.5" />
+          </svg>
+        </span>Receive Product
+      </a>
+
+      <a href="dealers.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </span>Dealers
+      </a>
+
+      <a href="reports.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg>
+        </span>Reports
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="logout" onclick="doLogout(); return false;">
+        <span class="nav-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <polyline points="16 17 21 12 16 7" />
+            <line x1="21" y1="12" x2="9" y2="12" />
+          </svg>
+        </span>ออกจากระบบ
+      </a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <div class="page-title">Receive Product</div>
+        <div class="page-sub">บันทึกการรับสินค้าเข้าคลัง</div>
+      </div>
+    </div>
+    <div class="page-content">
+      <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:22px;">
+
+        <!-- FORM -->
+        <div>
+          <div class="page-banner">
+            <h1>📥 รับสินค้าเข้าคลัง</h1>
+            <p>บันทึกการรับสินค้าจากผู้จำหน่าย</p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">ข้อมูลการรับสินค้า</div>
+            </div>
+            <div style="padding:18px 20px;">
+              <div class="form-group"><label class="form-label">เลขที่ PO อ้างอิง</label>
+                <select id="poRef" onchange="fillPO()">
+                  <option value="">— เลือก PO —</option>
+                  <option value="PO-089">PO-089 — เนบบี้แคร์ (฿28,500)</option>
+                  <option value="PO-088">PO-088 — P&G TH (฿42,000)</option>
+                  <option value="PO-086">PO-086 — Nestle TH (฿38,200)</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">ผู้จำหน่าย</label><input type="text" id="suppField"
+                    placeholder="ชื่อผู้จำหน่าย" readonly style="background:var(--gray-50)"></div>
+                <div class="form-group"><label class="form-label">วันที่รับสินค้า</label><input type="date"
+                    id="rcvDate"></div>
+              </div>
+              <div class="form-group"><label class="form-label">สินค้าที่รับ</label>
+                <div class="po-items" id="rcvItems">
+                  <div class="po-head">
+                    <span>สินค้า</span><span>จำนวน</span><span>ราคาทุน</span><span>วันหมดอายุ</span><span></span>
+                  </div>
+                  <div class="po-row">
+                    <select style="font-size:0.82rem">
+                      <option>นมผง NAN HA1 400g</option>
+                      <option>ผ้าอ้อม Pampers S</option>
+                      <option>สบู่เด็ก Johnson's</option>
+                    </select>
+                    <input type="number" value="50" min="1" style="font-size:0.82rem">
+                    <input type="number" value="285" min="0" style="font-size:0.82rem">
+                    <input type="date" value="2026-12-31" style="font-size:0.8rem">
+                    <button class="del-btn" onclick="this.closest('.po-row').remove()">🗑</button>
+                  </div>
+                  <div class="po-row">
+                    <select style="font-size:0.82rem">
+                      <option>ผ้าอ้อม Pampers S</option>
+                      <option>นมผง NAN HA1 400g</option>
+                    </select>
+                    <input type="number" value="30" min="1" style="font-size:0.82rem">
+                    <input type="number" value="180" min="0" style="font-size:0.82rem">
+                    <input type="date" value="2027-06-30" style="font-size:0.8rem">
+                    <button class="del-btn" onclick="this.closest('.po-row').remove()">🗑</button>
+                  </div>
+                </div>
+                <button onclick="addRow()"
+                  style="width:100%;padding:9px;border:2px dashed var(--gray-200);border-radius:10px;background:none;cursor:pointer;font-family:'Noto Sans Thai',sans-serif;font-size:0.84rem;color:var(--gray-400);margin-top:6px;transition:all .18s"
+                  onmouseover="this.style.borderColor='var(--pink)';this.style.color='var(--pink)'"
+                  onmouseout="this.style.borderColor='var(--gray-200)';this.style.color='var(--gray-400)'">+
+                  เพิ่มรายการ</button>
+              </div>
+              <div class="form-group"><label class="form-label">หมายเหตุ</label><textarea rows="2"
+                  placeholder="หมายเหตุเพิ่มเติม..."></textarea></div>
+              <!-- summary -->
+              <div style="background:var(--pink);border-radius:11px;padding:15px 17px;color:white;margin-bottom:14px">
+                <div style="display:flex;justify-content:space-between;font-size:0.84rem;margin-bottom:5px;opacity:.88">
+                  <span>จำนวนรายการ</span><span>2 รายการ</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:0.84rem;margin-bottom:5px;opacity:.88">
+                  <span>จำนวนสินค้า</span><span>80 ชิ้น</span>
+                </div>
+                <div
+                  style="display:flex;justify-content:space-between;font-size:1.05rem;font-weight:700;padding-top:8px;border-top:1px solid rgba(255,255,255,.3)">
+                  <span>มูลค่ารวม</span><span>฿19,650</span>
+                </div>
+              </div>
+              <button class="btn btn-pink" style="width:100%;padding:12px;font-size:0.93rem">✅
+                ยืนยันรับสินค้าเข้าคลัง</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HISTORY -->
+        <div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">ประวัติการรับสินค้า</div><button class="btn btn-outline btn-sm">📥 Export</button>
+            </div>
+            <div class="toolbar">
+              <div class="search-wrap"><span class="s-icon">🔍</span><input type="text" class="search-inp"
+                  placeholder="ค้นหา PO..."></div>
+              <select>
+                <option>ทุกผู้จำหน่าย</option>
+                <option>Nestle TH</option>
+                <option>P&G TH</option>
+                <option>J&J TH</option>
+              </select>
+              <input type="date" style="width:auto">
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>วันที่</th>
+                  <th>PO</th>
+                  <th>ผู้จำหน่าย</th>
+                  <th>รายการ</th>
+                  <th>มูลค่า</th>
+                  <th>ผู้รับ</th>
+                  <th>สถานะ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>14 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-089</td>
+                  <td>Nestle TH</td>
+                  <td>3 รายการ</td>
+                  <td>฿28,500</td>
+                  <td>สมชาย</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+                <tr>
+                  <td>12 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-088</td>
+                  <td>P&G TH</td>
+                  <td>5 รายการ</td>
+                  <td>฿42,000</td>
+                  <td>สมหญิง</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+                <tr>
+                  <td>10 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-087</td>
+                  <td>J&J TH</td>
+                  <td>8 รายการ</td>
+                  <td>฿15,600</td>
+                  <td>สมชาย</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+                <tr>
+                  <td>8 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-086</td>
+                  <td>Nestle TH</td>
+                  <td>4 รายการ</td>
+                  <td>฿38,200</td>
+                  <td>สมหญิง</td>
+                  <td><span class="badge bg-amber">รอตรวจสอบ</span></td>
+                </tr>
+                <tr>
+                  <td>5 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-085</td>
+                  <td>Petit Baby</td>
+                  <td>12 รายการ</td>
+                  <td>฿24,800</td>
+                  <td>สมชาย</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+                <tr>
+                  <td>3 มี.ค. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-084</td>
+                  <td>P&G TH</td>
+                  <td>3 รายการ</td>
+                  <td>฿18,000</td>
+                  <td>สมหญิง</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+                <tr>
+                  <td>28 ก.พ. 68</td>
+                  <td style="color:var(--pink);font-weight:700">PO-083</td>
+                  <td>Fisher-Price</td>
+                  <td>6 รายการ</td>
+                  <td>฿52,400</td>
+                  <td>สมชาย</td>
+                  <td><span class="badge bg-green">รับแล้ว</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="pagination">
+              <div class="page-info">แสดง 1–7 จาก 42 รายการ</div>
+              <div class="page-btns"><button class="pg-btn active">1</button><button class="pg-btn">2</button><button
+                  class="pg-btn">3</button><button class="pg-btn">›</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    document.getElementById('rcvDate').value = new Date().toISOString().split('T')[0];
+    const poData = { 'PO-089': { supp: 'บ.เนบบี้แคร์ จำกัด' }, 'PO-088': { supp: 'บ.พีแอนด์จี ไทย จำกัด' }, 'PO-086': { supp: 'บ.เนสท์เล่ ไทย จำกัด' } };
+    function fillPO() {
+      const v = document.getElementById('poRef').value;
+      document.getElementById('suppField').value = v && poData[v] ? poData[v].supp : '';
+    }
+    function addRow() {
+      const items = document.getElementById('rcvItems');
+      const r = document.createElement('div'); r.className = 'po-row';
+      r.innerHTML = `<select style="font-size:0.82rem"><option>นมผง NAN HA1 400g</option><option>ผ้าอ้อม Pampers S</option><option>สบู่เด็ก Johnson's</option></select><input type="number" value="1" min="1" style="font-size:0.82rem"><input type="number" value="0" min="0" style="font-size:0.82rem"><input type="date" style="font-size:0.8rem"><button class="del-btn" onclick="this.closest('.po-row').remove()">🗑</button>`;
+      items.appendChild(r);
+    }
+  </script>
+  <script>
+    (function () {
+      if (!sessionStorage.getItem('ms_user')) {
+        window.location.replace('index.html');
+      } else {
+        try {
+          const u = JSON.parse(sessionStorage.getItem('ms_user'));
+          const el = document.querySelector('.user-name');
+          const el2 = document.querySelector('.user-role');
+          if (el) el.textContent = u.name || 'ผู้ใช้งาน';
+          if (el2) el2.textContent = u.username || '';
+        } catch (e) { }
+      }
+    })();
+    function doLogout() {
+      if (confirm('ต้องการออกจากระบบหรือไม่?')) {
+        sessionStorage.removeItem('ms_user');
+        window.location.href = 'index.html';
+      }
+    }
+  </script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

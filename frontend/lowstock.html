@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <link rel="stylesheet" href="css/mamastock.css">
+  <title>Almost Out of Stock — MamaStock</title>
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="brand">ระบบสต็อกผลิตภัณฑ์<br>แม่และเด็ก</div>
+      <div class="brand-sub">MamaStock System</div>
+      <div class="user-row">
+        <div>
+          <div class="user-name">ผู้ดูแลระบบ</div>
+          <div class="user-role">admin</div>
+        </div>
+        <div class="u-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white"
+            stroke-width="2.5">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg></div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item ACTIVE_DASHBOARD">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" />
+            <rect x="14" y="3" width="7" height="7" />
+            <rect x="14" y="14" width="7" height="7" />
+            <rect x="3" y="14" width="7" height="7" />
+          </svg>
+        </span>Dashboard
+      </a>
+
+      <a href="products.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+          </svg>
+        </span>Products
+      </a>
+
+      <a href="sales.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+        </span>Sales
+      </a>
+
+      <a href="lowstock.html" class="nav-item active">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+            <line x1="12" y1="9" x2="12" y2="13" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+        </span>Almost out of stock
+      </a>
+
+      <a href="orders.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+          </svg>
+        </span>Purchase
+      </a>
+
+      <a href="receive.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="1" y="3" width="15" height="13" />
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+            <circle cx="5.5" cy="18.5" r="2.5" />
+            <circle cx="18.5" cy="18.5" r="2.5" />
+          </svg>
+        </span>Receive Product
+      </a>
+
+      <a href="dealers.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </span>Dealers
+      </a>
+
+      <a href="reports.html" class="nav-item">
+        <span class="nav-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg>
+        </span>Reports
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="logout" onclick="doLogout(); return false;">
+        <span class="nav-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <polyline points="16 17 21 12 16 7" />
+            <line x1="21" y1="12" x2="9" y2="12" />
+          </svg>
+        </span>ออกจากระบบ
+      </a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <div class="page-title">Almost Out of Stock</div>
+        <div class="page-sub">สินค้าที่ต้องการเติมสต็อกโดยด่วน</div>
+      </div>
+      <div class="topbar-right">
+        <button class="btn btn-pink" onclick="location.href='orders.html'">📨 สั่งซื้อทั้งหมด</button>
+      </div>
+    </div>
+    <div class="page-content">
+
+      <div
+        style="background:linear-gradient(135deg,#ef4444,#f97316);border-radius:var(--rad);padding:18px 24px;display:flex;align-items:center;gap:16px;color:white;margin-bottom:22px;">
+        <div style="font-size:2rem">🚨</div>
+        <div>
+          <div style="font-weight:700;font-size:1rem;font-family:'Prompt',sans-serif">พบสินค้าที่ต้องเติม 12 รายการ
+          </div>
+          <div style="font-size:0.83rem;opacity:.88;margin-top:3px">4 รายการหมดสต็อก • 8 รายการต่ำกว่า Min Stock</div>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#fee2e2">🔴</div>
+          <div class="stat-val" style="color:var(--red)">4</div>
+          <div class="stat-lbl">หมดสต็อก</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#fef3c7">🟡</div>
+          <div class="stat-val" style="color:var(--amber)">8</div>
+          <div class="stat-lbl">ต่ำกว่า Min Stock</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#dbeafe">💰</div>
+          <div class="stat-val">฿28,400</div>
+          <div class="stat-lbl">มูลค่าที่ต้องสั่ง (ประมาณ)</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">รายการสินค้าที่ต้องสั่งซื้อ</div>
+          <button class="btn btn-outline btn-sm">📥 Export Excel</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>สินค้า</th>
+              <th>หมวดหมู่</th>
+              <th>สต็อก</th>
+              <th>Min</th>
+              <th>ขาด</th>
+              <th>สถานะ</th>
+              <th>ผู้จำหน่าย</th>
+              <th>จำนวนสั่ง</th>
+              <th>สั่งซื้อ</th>
+            </tr>
+          </thead>
+          <tbody id="lowTbl"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const data = [
+      { e: '🍼', name: 'นมผง NAN HA1 400g', sku: 'SKU-001', cat: 'นมผงเด็ก', stock: 0, min: 20, dealer: 'Nestle TH' },
+      { e: '👶', name: 'ผ้าอ้อม Pampers S 40ชิ้น', sku: 'SKU-002', cat: 'ผ้าอ้อม', stock: 0, min: 15, dealer: 'P&G TH' },
+      { e: '🧴', name: 'โลชั่นเด็ก Pigeon 300ml', sku: 'SKU-015', cat: 'ครีมและสบู่', stock: 0, min: 15, dealer: 'Pigeon TH' },
+      { e: '🤱', name: 'ที่ปั๊มนม Spectra S1', sku: 'SKU-010', cat: 'อุปกรณ์แม่', stock: 0, min: 2, dealer: 'Spectra TH' },
+      { e: '💊', name: 'ครีมทาผื่น Bepanthen 30g', sku: 'SKU-007', cat: 'ครีมและสบู่', stock: 3, min: 10, dealer: 'Bayer TH' },
+      { e: '🧼', name: 'สบู่เด็ก Johnson\'s 100g', sku: 'SKU-003', cat: 'ครีมและสบู่', stock: 5, min: 20, dealer: 'J&J TH' },
+      { e: '🍼', name: 'นมผง Enfamil A+ 550g', sku: 'SKU-022', cat: 'นมผงเด็ก', stock: 4, min: 15, dealer: 'Mead Johnson' },
+      { e: '🎠', name: 'ยางกัดเด็ก Nuby', sku: 'SKU-031', cat: 'ของเล่น', stock: 2, min: 8, dealer: 'Nuby TH' },
+      { e: '👶', name: 'ผ้าอ้อม Moony M 54ชิ้น', sku: 'SKU-018', cat: 'ผ้าอ้อม', stock: 6, min: 15, dealer: 'Unicharm TH' },
+      { e: '🧴', name: 'แชมพูเด็ก Mustela 200ml', sku: 'SKU-025', cat: 'ครีมและสบู่', stock: 4, min: 12, dealer: 'Mustela TH' },
+      { e: '🍼', name: 'ขวดนม Avent 260ml', sku: 'SKU-008', cat: 'อุปกรณ์แม่', stock: 7, min: 10, dealer: 'Philips TH' },
+      { e: '👚', name: 'ชุดนอนเด็กแรกเกิด Petit', sku: 'SKU-042', cat: 'เสื้อผ้าเด็ก', stock: 5, min: 10, dealer: 'Petit Baby' },
+    ];
+    document.getElementById('lowTbl').innerHTML = data.map(p => {
+      const isOut = p.stock === 0;
+      const deficit = Math.max(0, p.min - p.stock);
+      const suggest = p.min * 3;
+      const pct = isOut ? 0 : Math.round(p.stock / p.min * 100);
+      const col = isOut ? 'var(--red)' : 'var(--amber)';
+      return `<tr>
+    <td><div style="display:flex;align-items:center;gap:10px">
+      <div style="width:34px;height:34px;border-radius:9px;background:var(--pink-pale);display:flex;align-items:center;justify-content:center">${p.e}</div>
+      <div><div style="font-weight:600;font-size:0.84rem">${p.name}</div><div style="font-size:0.72rem;color:var(--gray-400)">${p.sku}</div></div>
+    </div></td>
+    <td><span class="badge bg-pink">${p.cat}</span></td>
+    <td><div style="font-weight:700;color:${col}">${p.stock}</div>
+      <div style="height:5px;border-radius:3px;background:#f5f5f7;overflow:hidden;width:60px;margin-top:3px"><div style="height:100%;border-radius:3px;width:${pct}%;background:${col}"></div></div>
+    </td>
+    <td>${p.min}</td>
+    <td style="font-weight:700;color:var(--red)">-${deficit}</td>
+    <td>${isOut ? '<span class="badge bg-red">หมดสต็อก</span>' : '<span class="badge bg-amber">ต่ำกว่า Min</span>'}</td>
+    <td style="font-size:0.82rem">${p.dealer}</td>
+    <td><input type="number" value="${suggest}" min="1" style="width:70px;padding:6px 9px;font-size:0.82rem"></td>
+    <td><button class="btn btn-pink btn-xs" onclick="location.href='orders.html'">สั่งซื้อ</button></td>
+  </tr>`;
+    }).join('');
+  </script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>
